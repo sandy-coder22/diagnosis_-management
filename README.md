@@ -116,14 +116,28 @@ and small clinic setups.
 🖼 Screenshots (Replace With Real Images)
 --------------------------------------------------------------
 1. Main Menu
- <img width="365" height="283" alt="Screenshot 2025-11-25 114300" src="https://github.com/user-attachments/assets/1a3de78f-c3be-49f6-bb7e-62a7e2398bef" /> 
+ <img width="365" height="283" alt="Screenshot 2025-11-25 114300" src="https://github.com/user-attachments/assets/1a3de78f-c3be-49f6-bb7e-62a7e2398bef" />
+
+
+
+
+
+ 
 2. Add Diagnosis
  <img width="371" height="651" alt="Screenshot 2025-11-25 114327" src="https://github.com/user-attachments/assets/254bc977-b000-4410-93cd-c9e7b9858315" />
+
+
+
+ 
 
   
  
 3. Search Diagnosis
  <img width="396" height="331" alt="Screenshot 2025-11-25 114417" src="https://github.com/user-attachments/assets/03480b5a-7014-4538-a0dd-c3712201f0f7" />
+
+
+
+ 
 
 4. Exit
     <img width="442" height="152" alt="Screenshot 2025-11-25 114430" src="https://github.com/user-attachments/assets/55ac4e76-b314-459e-a504-d5f4585d1142" />
